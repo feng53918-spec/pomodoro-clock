@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(\\(Get-Item \"C:\\\\Users\\\\QF\\\\AppData\\\\Local\\\\GitHubDesktop\"\\).GetFileSystemInfos\\(\\) | Select-Object Name)",
+      "PowerShell($dir = Get-Item \"C:\\\\Users\\\\QF\\\\AppData\\\\Local\\\\GitHubDesktop\"; $dir.GetDirectories\\(\\) | Select-Object -First 5 Name; $dir.GetFiles\\(\\) | Select-Object -First 5 Name)",
+      "PowerShell(cmd /c \"dir /a C:\\\\Users\\\\QF\\\\AppData\\\\Local\\\\GitHubDesktop\")",
+      "PowerShell(cmd /c \"where /r C:\\\\Users\\\\QF\\\\AppData\\\\Local\\\\GitHubDesktop\\\\app-3.5.8 git.exe\" 2>&1 | Select-Object -First 3)"
+    ]
+  }
+}
